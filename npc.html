@@ -245,5 +245,10 @@
    
   </section>
 </main>
+  <script>
+  if (new URLSearchParams(window.location.search).get("from") === "nsysu") {
+    document.querySelector("a.back").href = "nsysu.html#works";
+  }
+</script>
 </body>
 </html>
