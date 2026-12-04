@@ -290,6 +290,18 @@
       prevProject.href = "npc.html";
     }
   </script>
+<script>
+  const from = new URLSearchParams(window.location.search).get("from");
+  const backLink = document.getElementById("back-to-portfolio");
+  const prevProject = document.getElementById("prev-project");
 
+  if (from === "nsysu") {
+    backLink.href = "nsysu.html#works";
+    prevProject.href = "npc.html?from=nsysu";
+  } else {
+    backLink.href = "index.html#works";
+    prevProject.href = "npc.html";
+  }
+</script>
 </body>
 </html>
