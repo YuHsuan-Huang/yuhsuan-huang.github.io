@@ -244,9 +244,12 @@
    
   </section>
 </main>
-  <script>
-  if (new URLSearchParams(window.location.search).get("from") === "nsysu") {
+<script>
+  const from = new URLSearchParams(window.location.search).get("from");
+
+  if (from === "nsysu") {
     document.querySelector("a.back").href = "nsysu.html#works";
+    document.querySelector('a[href="camera.html"]').href = "camera.html?from=nsysu";
   }
 </script>
 </body>
